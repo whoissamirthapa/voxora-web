@@ -1,0 +1,22 @@
+# Node / Vite / React / TypeScript
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.tsbuildinfo
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# Environment & secrets (NEVER commit real env files)
+.env
+.env.*
+!.env.example
+*.local
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
